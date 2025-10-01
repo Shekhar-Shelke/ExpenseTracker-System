@@ -61,5 +61,5 @@ Run this project in less than 5 minutes and impress anyone with a complete full-
 
 <h2>👨‍💻 Author</h2>
 
-Chinkal Kedia – MCA Student | Anudip Foundation
+Shekhar Shelke – MCA Student | Anudip Foundation
 
